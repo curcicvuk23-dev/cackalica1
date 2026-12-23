@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Čačkalica, pub kviz u Čačku</title>
+<meta name="description" content="Pub kviz u kafićima i barovima u Čačku. Četiri runde, dva muzička pitanja i finale u kom ulažeš poene.">
+<meta name="theme-color" content="#17352a">
+<meta property="og:title" content="Čačkalica, pub kviz u Čačku">
+<meta property="og:description" content="Okupi društvo i pročačkaj mozak.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbe8bd"/><stop offset=".5" stop-color="#e8c583"/><stop offset="1" stop-color="#b98a48"/></linearGradient>
+<radialGradient id="olive" cx=".55" cy=".3" r=".8"><stop stop-color="#c3cb58"/><stop offset=".55" stop-color="#8f9c2f"/><stop offset="1" stop-color="#56631a"/></radialGradient>
+<path id="pick" d="M-74 0L-50-6H50L74 0L50 6H-50Z" fill="url(#wood)"/>
+<path id="shade" d="M-74 0L-50-6H50L74 0L50 6H-50Z" fill="#0c2119" opacity=".5"/>
+</defs>
+</svg>
+<div class="bar">
+<div class="wrap top">
+<a class="logo" href="./"><svg viewBox="0 0 96 48" aria-hidden="true"><use href="#pick" transform="translate(48 24) rotate(-14) scale(.62)"/><g transform="translate(48 24) rotate(-14)"><ellipse rx="20" ry="16" fill="url(#olive)"/><ellipse cx="-14" rx="3.5" ry="6" fill="#b8321f"/></g></svg>Čačkalica</a>
+<button class="meni" popovertarget="nav">Meni</button>
+<nav id="nav" popover><a href="#raspored">Raspored</a><a href="#kviz">Kako izgleda</a><a href="#prijava">Prijava</a><a href="#firme">Za firme i lokale</a><a href="#kontakt">Kontakt</a></nav>
+</div>
+</div>
+<header class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap split">
+<div>
+<h1>Pročačkaj mozak sa ekipom</h1>
+<p class="lead">Čačkalica je pub kviz u čačanskim kafićima i barovima. Skupi ekipu, zauzmite sto i pokažite šta znate.</p>
+<div class="actions"><a class="btn" href="#prijava">Prijavi ekipu</a><a class="quiet" href="#probaj">Probaj tri pitanja</a></div>
+</div>
+<div class="stage" role="img" aria-label="Znak pitanja složen od čačkalica, sa maslinom umesto tačke">
+<svg class="mark flat" viewBox="40 0 420 640" aria-hidden="true">
+<g class="seg" style="--i:0"><use href="#shade" transform="translate(94.7 155) rotate(-67.3)"/><use href="#pick" transform="translate(90.7 148) rotate(-67.3)"/><use href="#shade" transform="translate(130.9 155.8) rotate(-59.3)"/><use href="#pick" transform="translate(126.9 148.8) rotate(-59.3)"/><use href="#shade" transform="translate(117.6 132.7) rotate(-62.3)"/><use href="#pick" transform="translate(113.6 125.7) rotate(-62.3)"/><use href="#shade" transform="translate(139.5 163.2) rotate(-70.3)"/><use href="#pick" transform="translate(135.5 156.2) rotate(-70.3)"/><use href="#shade" transform="translate(126.2 140.2) rotate(-60.3)"/><use href="#pick" transform="translate(122.2 133.2) rotate(-60.3)"/></g>
+<g class="seg" style="--i:1"><use href="#shade" transform="translate(198 53.4) rotate(-17.7)"/><use href="#pick" transform="translate(194 46.4) rotate(-17.7)"/><use href="#shade" transform="translate(194.2 90.8) rotate(-20.7)"/><use href="#pick" transform="translate(190.2 83.8) rotate(-20.7)"/><use href="#shade" transform="translate(199.5 64.7) rotate(-28.7)"/><use href="#pick" transform="translate(195.5 57.7) rotate(-28.7)"/><use href="#shade" transform="translate(195.6 102.1) rotate(-18.7)"/><use href="#pick" transform="translate(191.6 95.1) rotate(-18.7)"/><use href="#shade" transform="translate(201 76) rotate(-25.7)"/><use href="#pick" transform="translate(197 69) rotate(-25.7)"/></g>
+<g class="seg" style="--i:2"><use href="#shade" transform="translate(314.6 50.3) rotate(21.3)"/><use href="#pick" transform="translate(310.6 43.3) rotate(21.3)"/><use href="#shade" transform="translate(317.9 86.4) rotate(13.3)"/><use href="#pick" transform="translate(313.9 79.4) rotate(13.3)"/><use href="#shade" transform="translate(308.1 59.6) rotate(23.3)"/><use href="#pick" transform="translate(304.1 52.6) rotate(23.3)"/><use href="#shade" transform="translate(311.4 95.7) rotate(16.3)"/><use href="#pick" transform="translate(307.4 88.7) rotate(16.3)"/><use href="#shade" transform="translate(301.7 69) rotate(24.3)"/><use href="#pick" transform="translate(297.7 62) rotate(24.3)"/></g>
+<g class="seg" style="--i:3"><use href="#shade" transform="translate(414.7 156.1) rotate(65.3)"/><use href="#pick" transform="translate(410.7 149.1) rotate(65.3)"/><use href="#shade" transform="translate(377.6 149.7) rotate(75.3)"/><use href="#pick" transform="translate(373.6 142.7) rotate(75.3)"/><use href="#shade" transform="translate(403.3 156.8) rotate(68.3)"/><use href="#pick" transform="translate(399.3 149.8) rotate(68.3)"/><use href="#shade" transform="translate(366.2 150.4) rotate(76.3)"/><use href="#pick" transform="translate(362.2 143.4) rotate(76.3)"/><use href="#shade" transform="translate(391.9 157.5) rotate(73.3)"/><use href="#pick" transform="translate(387.9 150.5) rotate(73.3)"/></g>
+<g class="seg" style="--i:4"><use href="#shade" transform="translate(395.4 269.7) rotate(124.5)"/><use href="#pick" transform="translate(391.4 262.7) rotate(124.5)"/><use href="#shade" transform="translate(376.1 237.5) rotate(117.5)"/><use href="#pick" transform="translate(372.1 230.5) rotate(117.5)"/><use href="#shade" transform="translate(387.5 261.6) rotate(125.5)"/><use href="#pick" transform="translate(383.5 254.6) rotate(125.5)"/><use href="#shade" transform="translate(351.4 257.8) rotate(122.5)"/><use href="#pick" transform="translate(347.4 250.8) rotate(122.5)"/><use href="#shade" transform="translate(379.5 253.4) rotate(114.5)"/><use href="#pick" transform="translate(375.5 246.4) rotate(114.5)"/></g>
+<g class="seg" style="--i:5"><use href="#shade" transform="translate(329 357.9) rotate(131.3)"/><use href="#pick" transform="translate(325 350.9) rotate(131.3)"/><use href="#shade" transform="translate(294.9 345.6) rotate(139.3)"/><use href="#pick" transform="translate(290.9 338.6) rotate(139.3)"/><use href="#shade" transform="translate(323.3 348.1) rotate(136.3)"/><use href="#pick" transform="translate(319.3 341.1) rotate(136.3)"/><use href="#shade" transform="translate(289.2 335.8) rotate(128.3)"/><use href="#pick" transform="translate(285.2 328.8) rotate(128.3)"/><use href="#shade" transform="translate(317.5 338.3) rotate(138.3)"/><use href="#pick" transform="translate(313.5 331.3) rotate(138.3)"/></g>
+<g class="seg" style="--i:6"><use href="#shade" transform="translate(284.4 462.1) rotate(98)"/><use href="#pick" transform="translate(280.4 455.1) rotate(98)"/><use href="#shade" transform="translate(252.3 442.4) rotate(95)"/><use href="#pick" transform="translate(248.3 435.4) rotate(95)"/><use href="#shade" transform="translate(273.5 458.6) rotate(87)"/><use href="#pick" transform="translate(269.5 451.6) rotate(87)"/><use href="#shade" transform="translate(241.5 438.9) rotate(97)"/><use href="#pick" transform="translate(237.5 431.9) rotate(97)"/><use href="#shade" transform="translate(262.7 455) rotate(90)"/><use href="#pick" transform="translate(258.7 448) rotate(90)"/></g>
+<g class="seg" style="--i:7"><ellipse cx="262" cy="592" rx="46" ry="38" fill="#0c2119" opacity=".55"/><g transform="translate(256 582) rotate(-24) scale(1.35 .8)"><use href="#pick"/></g><g transform="translate(256 582) rotate(-24)"><ellipse rx="46" ry="37" fill="url(#olive)"/><ellipse cx="-34" rx="7" ry="13" fill="#b8321f"/><ellipse cx="6" cy="-19" rx="19" ry="5" fill="#eef0b4" opacity=".5"/></g></g>
+</svg>
+</div>
+</div>
+</header>
+<main>
+<section class="raspored" id="raspored">
+<div class="wrap">
+<h2>Raspored</h2>
+<ol id="termini"><li class="prazno"><div><h3>Prvi termin još nije objavljen</h3><p>Čim bude poznat, ovde će pisati dan, vreme i lokal. Najbrže ćeš ga videti na <a data-ig href="https://www.instagram.com/cackalica.kviz/">Instagramu</a>.</p></div></li></ol>
+<p class="napomena">Raspored može da se promeni. Pre polaska proveri Instagram.</p>
+</div>
+</section>
+<section class="tok" id="kviz">
+<div class="wrap">
+<div class="broji"><canvas aria-hidden="true"></canvas></div>
+<div>
+<h2>Jedno veče, 23 pitanja</h2>
+<ol class="rounds">
+<li><strong>Prva runda</strong><svg class="flat" viewBox="0 0 192 72" aria-hidden="true"><use href="#pick" transform="translate(10 36) rotate(88) scale(.44)"/><use href="#pick" transform="translate(32 36) rotate(93) scale(.44)"/><use href="#pick" transform="translate(54 36) rotate(89) scale(.44)"/><use href="#pick" transform="translate(76 36) rotate(92) scale(.44)"/><use href="#pick" transform="translate(43 36) rotate(-24) scale(.6)"/></svg><p>Pet pitanja za zagrevanje. Ekipa se dogovori, zapiše odgovor i preda papirić posle svakog pitanja.</p></li>
+<li><strong>Druga runda</strong><svg class="flat" viewBox="0 0 192 72" aria-hidden="true"><use href="#pick" transform="translate(10 36) rotate(88) scale(.44)"/><use href="#pick" transform="translate(32 36) rotate(93) scale(.44)"/><use href="#pick" transform="translate(54 36) rotate(89) scale(.44)"/><use href="#pick" transform="translate(76 36) rotate(92) scale(.44)"/><use href="#pick" transform="translate(43 36) rotate(-24) scale(.6)"/><g fill="none" stroke="#15241c" stroke-width="3"><path d="M142 52V18l24-5v34"/></g><ellipse cx="135" cy="53" rx="8" ry="6" fill="#15241c"/><ellipse cx="159" cy="48" rx="8" ry="6" fill="#15241c"/></svg><p>Još pet pitanja, pa muzičko. Slušate pesmu i pogađate izvođača i naslov.</p></li>
+<li><strong>Treća runda</strong><svg class="flat" viewBox="0 0 192 72" aria-hidden="true"><use href="#pick" transform="translate(10 36) rotate(88) scale(.44)"/><use href="#pick" transform="translate(32 36) rotate(93) scale(.44)"/><use href="#pick" transform="translate(54 36) rotate(89) scale(.44)"/><use href="#pick" transform="translate(76 36) rotate(92) scale(.44)"/><use href="#pick" transform="translate(43 36) rotate(-24) scale(.6)"/></svg><p>Pitanja postaju teža. Dobro dođe neko ko pamti beskorisne stvari.</p></li>
+<li><strong>Četvrta runda</strong><svg class="flat" viewBox="0 0 192 72" aria-hidden="true"><use href="#pick" transform="translate(10 36) rotate(88) scale(.44)"/><use href="#pick" transform="translate(32 36) rotate(93) scale(.44)"/><use href="#pick" transform="translate(54 36) rotate(89) scale(.44)"/><use href="#pick" transform="translate(76 36) rotate(92) scale(.44)"/><use href="#pick" transform="translate(43 36) rotate(-24) scale(.6)"/><g fill="none" stroke="#15241c" stroke-width="3"><path d="M142 52V18l24-5v34"/></g><ellipse cx="135" cy="53" rx="8" ry="6" fill="#15241c"/><ellipse cx="159" cy="48" rx="8" ry="6" fill="#15241c"/></svg><p>Najtežih pet i drugo muzičko pitanje.</p></li>
+<li><strong>Finale</strong><svg class="flat" viewBox="0 0 192 72" aria-hidden="true"><use href="#pick" transform="translate(48 36) rotate(-24) scale(.6)"/><g transform="translate(48 36) rotate(-24)"><ellipse rx="22" ry="17" fill="url(#olive)"/><ellipse cx="-16" rx="3.5" ry="6" fill="#b8321f"/></g></svg><p>Prvo čujete temu, pa ulažete osvojene poene, nikad novac. Možete da uložite sve, ništa ili bilo šta između.</p></li>
+</ol>
+</div>
+</div>
+</section>
+<section class="try" id="probaj">
+<div class="wrap">
+<div><h2>Probaj pre nego što dođeš</h2><p>Trag je uvek u pitanju. Telefon ostaje u džepu.</p></div>
+<div>
+<details><summary>Dunav protiče kroz četiri glavna grada. Tri su Beč, Bratislava i Beograd. Koji je četvrti?<span>Pokaži odgovor</span></summary><p class="answer">Budimpešta</p></details>
+<details><summary>Rođen je u Čačku, igrao je za Borac i Partizan, a kao trener je devet puta osvojio Evroligu. Ko je to?<span>Pokaži odgovor</span></summary><p class="answer">Željko Obradović</p></details>
+<details><summary>U filmu „Ko to tamo peva“ autobus krcka ka Beogradu 1941. godine. Kako se zove firma koja ga vozi?<span>Pokaži odgovor</span></summary><p class="answer">Krstić i sin</p></details>
+</div>
+</div>
+</section>
+<section class="prijava" id="prijava">
+<div class="wrap">
+<div>
+<h2>Kako da prijaviš ekipu</h2>
+<p>Kopiraj poruku, popuni je i pošalji nam na Instagram. Mesto imaš kad ti potvrdimo.</p>
+<pre id="poruka">Ime:
+Ime ekipe:
+Koliko nas dolazi:
+Kviz i datum:</pre>
+<div class="actions"><button class="btn" id="kopiraj" aria-live="polite">Kopiraj poruku</button><a class="quiet" data-ig href="https://www.instagram.com/cackalica.kviz/">Otvori Instagram</a></div>
+<p class="sitno">Prijavom prihvataš <a href="pravila.html">pravila kviza</a>. Podatke koristimo samo za rezervaciju. Pročitaj <a href="pravila.html#privatnost">kako ih čuvamo</a>.</p>
+</div>
+<dl id="info">
+<div><dt>Trajanje</dt><dd>Oko dva sata</dd></div>
+<div><dt>Cena</dt><dd>500 din po igraču</dd></div>
+<div><dt>Nagrade</dt><dd>Vrsta i vrednost pišu uz svaki termin</dd></div>
+<div><dt>Odgovori</dt><dd>Zapisujete ih na papiriće</dd></div>
+<div><dt>Nerešeno</dt><dd>Odlučuje pitanje sa brojem. Pobeđuje najtačniji odgovor, bez izvlačenja.</dd></div>
+<div><dt>Telefoni</dt><dd>U džepu dok traje pitanje</dd></div>
+</dl>
+</div>
+</section>
+<section class="firme" id="firme">
+<div class="wrap">
+<h2>Kviz za tvoju firmu, proslavu ili lokal</h2>
+<div class="vrste">
+<div><h3>Tim bilding</h3><p>Kviz za kolege, sa pitanjima o firmi ako ih želite. Pošalji nam datum, mesto i broj ljudi.</p></div>
+<div><h3>Rođendan i proslava</h3><p>Pitanja o slavljeniku, društvu i zajedničkim uspomenama. Priče nam šalješ ti, mi pravimo kviz.</p></div>
+<div><h3>Kafić ili bar</h3><p>Kviz radnim danom, kad ti treba više gostiju. Mi donosimo pitanja i vodimo veče.</p></div>
+</div>
+<a class="btn" data-ig href="https://www.instagram.com/cackalica.kviz/">Dogovori kviz</a>
+</div>
+</section>
+<section id="utisci" hidden>
+<div class="wrap"><h2>Kako je bilo</h2><div id="galerija"></div><div id="citati"></div></div>
+</section>
+<section class="kontakt" id="kontakt">
+<div class="wrap">
+<h2>Kontakt</h2>
+<dl id="kontakti"><div><dt>Instagram</dt><dd><a id="ig" data-ig href="https://www.instagram.com/cackalica.kviz/">@cackalica.kviz</a></dd></div></dl>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Čačkalica, pub kviz iz Čačka</span><a href="pravila.html">Pravila, reklamacije i privatnost</a></div></footer>
+<script src="podaci.js"></script>
+<script src="raspored.js"></script>
+<script src="kontakt.js"></script>
+<script src="app.js"></script>
+<script src="3d.js" defer onerror="document.documentElement.classList.add('no3d')"></script>
+</body>
+</html>
